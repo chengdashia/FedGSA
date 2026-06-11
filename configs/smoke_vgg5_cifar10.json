@@ -1,0 +1,17 @@
+{
+  "name": "smoke_vgg5_cifar10",
+  "dataset": "cifar10",
+  "dataset_root": "FedAdapt-main/local_test/dataset",
+  "model": "vgg5",
+  "rounds": 1,
+  "clients": [
+    {"id": "client1", "samples": 8, "local_epochs": 1, "cpu_speed": 1.0, "bandwidth_mbps": 40.0, "base_rtt_ms": 2.0},
+    {"id": "client2", "samples": 8, "local_epochs": 1, "cpu_speed": 0.65, "bandwidth_mbps": 12.0, "base_rtt_ms": 8.0}
+  ],
+  "batch_size": 4,
+  "test_samples": 20,
+  "learning_rate": 0.01,
+  "groups": 2,
+  "history_window": 4,
+  "device": "cpu"
+}
